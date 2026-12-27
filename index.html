@@ -15,6 +15,7 @@
     background-position:calc(var(--px)*1%) calc(var(--py)*1%);transition:transform .18s ease,box-shadow .18s ease;cursor:pointer}
   .start .go:hover,.start .go:focus-visible{outline:none;transform:translateY(-3%) scale(1.04);box-shadow:0 0 0 3px #ff9a3c,0 0 18px 4px rgba(255,154,60,.38),0 14px 24px rgba(120,80,40,.18)}
   .start .go:active{transform:translateY(1%) scale(.98)}
+  .start .foot{position:absolute;left:0;right:0;bottom:8px;margin:0;text-align:center;font:700 27px/1 'Dongle',sans-serif;color:#7a5233;pointer-events:none}
   .start.hide{opacity:0;visibility:hidden}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style>
@@ -25,6 +26,7 @@
     <h1 class="sr">도토리 코딩</h1>
     <a class="go" href="#list" id="go" aria-label="시작하기" style="--x:54.46%;--y:56.98%;--w:20.71;--h:16.25;--px:68.69;--py:68.03"></a>
   </div>
+  <p class="foot">제작 : 김정이 선생님 💕 © 2026 LALA CLASS</p>
 </div>
 <script>
   if (location.hash === '#list') document.getElementById('start').classList.add('hide');
